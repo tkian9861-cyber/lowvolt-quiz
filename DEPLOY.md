@@ -2,7 +2,7 @@
 
 ## 当前已部署
 
-**https://tkian9861-cyber.github.io/cn-/** （GitHub Pages，main 分支根目录）
+**https://tkian9861-cyber.github.io/lowvolt-quiz/** （GitHub Pages，main 分支根目录）
 
 推送代码后自动重新构建，约 1 分钟生效，网址不变。
 

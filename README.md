@@ -10,7 +10,7 @@
 
 ## 在线使用
 
-**https://tkian9861-cyber.github.io/cn-/**
+**https://tkian9861-cyber.github.io/lowvolt-quiz/**
 
 手机 / 电脑均可直接访问，微信里粘贴链接即可打开刷题。首次打开需加载约 1.9MB 单文件，会有 1～2 秒白屏，之后正常。
 
